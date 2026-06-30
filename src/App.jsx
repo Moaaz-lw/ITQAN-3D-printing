@@ -6,7 +6,7 @@ import Contacts from './Componants/Contacts';
 function App() {
   return (
     <>
-      <Nav />
+      <Nav/>
       
       <div className="text-center" style={{ padding: '235px 20px', background: 'transparent' }}>
           <h1 style={{ color: '#1a237e', fontWeight: 'bold', fontSize: '3.5rem', margin: 0 }}>ITQAN</h1>
